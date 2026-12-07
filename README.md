@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Lucas 👋
 
-<!--
-**lucas-esp/lucas-esp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Full Stack Pleno. Trabalho com PHP, JavaScript, MySQL e React em uma plataforma de gestão para salões, além de integrações, APIs e automações com n8n.
 
-Here are some ideas to get you started:
+**Stack:** PHP · JavaScript · MySQL · React · jQuery · n8n
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projetos
+
+- [SubPlayer](https://github.com/lucas-esp/subplayer): app de streaming para TVs LG (webOS), com navegação completa pelo controle remoto
+- [Vigil Auto Elétrica](https://vigilautoeletrica.vercel.app): site institucional para oficina de elétrica automotiva
+- [Portal de notícias](https://github.com/lucas-esp/firebase-blog-main): TCC em React e Firebase
+
+Meu trabalho principal fica em repositórios privados.
+
+📫 [LinkedIn](https://www.linkedin.com/in/lucas-espiritosanto) · lucas.espiritosanto99@gmail.com
